@@ -1,0 +1,23 @@
+# Dataset (both spellings, since the folder name case varies)
+BreaKHis_v1/
+BreakHis_v1/
+histology_slides/
+*.zip
+*.tar.gz
+
+# Credentials
+kaggle.json
+.kaggle/
+access_token
+.env
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

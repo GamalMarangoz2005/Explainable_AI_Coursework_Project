@@ -1,0 +1,132 @@
+{
+  "flip_consistency": [
+    {
+      "case": 1,
+      "kind": "correct_benign",
+      "pred_original": "benign",
+      "pred_flipped": "benign",
+      "p_original": 0.9989,
+      "p_flipped": 0.9987,
+      "map_correlation": 0.722,
+      "top20_iou": 0.363
+    },
+    {
+      "case": 2,
+      "kind": "correct_benign",
+      "pred_original": "benign",
+      "pred_flipped": "benign",
+      "p_original": 0.7554,
+      "p_flipped": 0.5256,
+      "map_correlation": 0.123,
+      "top20_iou": 0.127
+    },
+    {
+      "case": 3,
+      "kind": "correct_malignant",
+      "pred_original": "malignant",
+      "pred_flipped": "malignant",
+      "p_original": 0.986,
+      "p_flipped": 0.9794,
+      "map_correlation": 0.79,
+      "top20_iou": 0.363
+    },
+    {
+      "case": 4,
+      "kind": "correct_malignant",
+      "pred_original": "malignant",
+      "pred_flipped": "malignant",
+      "p_original": 0.997,
+      "p_flipped": 0.9981,
+      "map_correlation": -0.373,
+      "top20_iou": 0.048
+    },
+    {
+      "case": 5,
+      "kind": "incorrect_false_positive",
+      "pred_original": "malignant",
+      "pred_flipped": "malignant",
+      "p_original": 0.9951,
+      "p_flipped": 0.9974,
+      "map_correlation": 0.935,
+      "top20_iou": 0.743
+    },
+    {
+      "case": 6,
+      "kind": "incorrect_false_negative",
+      "pred_original": "benign",
+      "pred_flipped": "benign",
+      "p_original": 0.9972,
+      "p_flipped": 0.9958,
+      "map_correlation": 0.845,
+      "top20_iou": 0.609
+    }
+  ],
+  "occlusion_vs_random": [
+    {
+      "case": 1,
+      "kind": "correct_benign",
+      "p_original": 0.9989,
+      "p_after_cam_mask": 0.9716,
+      "drop_cam_mask": 0.0272,
+      "random_drop_mean": 0.0132,
+      "random_drop_sd": 0.0101,
+      "cam_drop_percentile_vs_random": 83.3
+    },
+    {
+      "case": 2,
+      "kind": "correct_benign",
+      "p_original": 0.7554,
+      "p_after_cam_mask": 0.2854,
+      "drop_cam_mask": 0.47,
+      "random_drop_mean": 0.4349,
+      "random_drop_sd": 0.1483,
+      "cam_drop_percentile_vs_random": 50.0
+    },
+    {
+      "case": 3,
+      "kind": "correct_malignant",
+      "p_original": 0.986,
+      "p_after_cam_mask": 0.9593,
+      "drop_cam_mask": 0.0267,
+      "random_drop_mean": -0.0075,
+      "random_drop_sd": 0.0046,
+      "cam_drop_percentile_vs_random": 100.0
+    },
+    {
+      "case": 4,
+      "kind": "correct_malignant",
+      "p_original": 0.997,
+      "p_after_cam_mask": 0.9995,
+      "drop_cam_mask": -0.0025,
+      "random_drop_mean": -0.0021,
+      "random_drop_sd": 0.0008,
+      "cam_drop_percentile_vs_random": 46.7
+    },
+    {
+      "case": 5,
+      "kind": "incorrect_false_positive",
+      "p_original": 0.9951,
+      "p_after_cam_mask": 0.9945,
+      "drop_cam_mask": 0.0006,
+      "random_drop_mean": -0.0027,
+      "random_drop_sd": 0.002,
+      "cam_drop_percentile_vs_random": 90.0
+    },
+    {
+      "case": 6,
+      "kind": "incorrect_false_negative",
+      "p_original": 0.9972,
+      "p_after_cam_mask": 0.8204,
+      "drop_cam_mask": 0.1768,
+      "random_drop_mean": 0.0245,
+      "random_drop_sd": 0.0326,
+      "cam_drop_percentile_vs_random": 100.0
+    }
+  ],
+  "settings": {
+    "top_fraction": 0.2,
+    "random_controls": 30,
+    "seed": 42,
+    "checkpoint": "best_resnet18_lr3e-5.pt"
+  }
+}

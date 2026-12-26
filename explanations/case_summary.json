@@ -1,0 +1,62 @@
+[
+  {
+    "case": 1,
+    "kind": "correct_benign",
+    "true": "benign",
+    "predicted": "benign",
+    "probability_predicted_class": 0.9978,
+    "P_malignant": 0.0022,
+    "file": "./BreaKHis_v1/BreaKHis_v1/BreaKHis_v1/histology_slides/breast/benign/SOB/tubular_adenoma/SOB_B_TA_14-15275/40X/SOB_B_TA-14-15275-40-010.png",
+    "explanation_figure": "case1_correct_benign_true-benign_pred-benign_p0.998_SOB_B_TA-14-15275-40-010.png"
+  },
+  {
+    "case": 2,
+    "kind": "correct_benign",
+    "true": "benign",
+    "predicted": "benign",
+    "probability_predicted_class": 0.6861,
+    "P_malignant": 0.3139,
+    "file": "./BreaKHis_v1/BreaKHis_v1/BreaKHis_v1/histology_slides/breast/benign/SOB/tubular_adenoma/SOB_B_TA_14-13200/40X/SOB_B_TA-14-13200-40-005.png",
+    "explanation_figure": "case2_correct_benign_true-benign_pred-benign_p0.686_SOB_B_TA-14-13200-40-005.png"
+  },
+  {
+    "case": 3,
+    "kind": "correct_malignant",
+    "true": "malignant",
+    "predicted": "malignant",
+    "probability_predicted_class": 0.9838,
+    "P_malignant": 0.9838,
+    "file": "./BreaKHis_v1/BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-2980/40X/SOB_M_DC-14-2980-40-007.png",
+    "explanation_figure": "case3_correct_malignant_true-malignant_pred-malignant_p0.984_SOB_M_DC-14-2980-40-007.png"
+  },
+  {
+    "case": 4,
+    "kind": "correct_malignant",
+    "true": "malignant",
+    "predicted": "malignant",
+    "probability_predicted_class": 0.9941,
+    "P_malignant": 0.9941,
+    "file": "./BreaKHis_v1/BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-15570C/40X/SOB_M_LC-14-15570C-40-007.png",
+    "explanation_figure": "case4_correct_malignant_true-malignant_pred-malignant_p0.994_SOB_M_LC-14-15570C-40-007.png"
+  },
+  {
+    "case": 5,
+    "kind": "incorrect_false_positive",
+    "true": "benign",
+    "predicted": "malignant",
+    "probability_predicted_class": 0.9873,
+    "P_malignant": 0.9873,
+    "file": "./BreaKHis_v1/BreaKHis_v1/BreaKHis_v1/histology_slides/breast/benign/SOB/fibroadenoma/SOB_B_F_14-29960AB/40X/SOB_B_F-14-29960AB-40-010.png",
+    "explanation_figure": "case5_incorrect_false_positive_true-benign_pred-malignant_p0.987_SOB_B_F-14-29960AB-40-010.png"
+  },
+  {
+    "case": 6,
+    "kind": "incorrect_false_negative",
+    "true": "malignant",
+    "predicted": "benign",
+    "probability_predicted_class": 0.999,
+    "P_malignant": 0.001,
+    "file": "./BreaKHis_v1/BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/mucinous_carcinoma/SOB_M_MC_14-10147/40X/SOB_M_MC-14-10147-40-008.png",
+    "explanation_figure": "case6_incorrect_false_negative_true-malignant_pred-benign_p0.999_SOB_M_MC-14-10147-40-008.png"
+  }
+]
